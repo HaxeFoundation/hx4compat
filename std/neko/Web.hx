@@ -321,7 +321,7 @@ class Web {
 	static var _flush:Dynamic;
 	static var _get_client_headers:Dynamic;
 	static var _get_http_method:Dynamic;
-	static var _base_decode = Lib.load("std", "base_decode", 2);
+	static var _base_decode : Dynamic = Lib.load("std", "base_decode", 2);
 	static var _log_message:Dynamic;
 
 	static function __init__() {

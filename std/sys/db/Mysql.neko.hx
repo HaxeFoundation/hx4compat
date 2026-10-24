@@ -31,19 +31,19 @@ private class D {
 		neko.Lib.load("mysql5", "connect", 1);
 		"mysql5";
 	} catch (e:Dynamic) "mysql";
-	public static var connect = load("connect", 1);
-	public static var select_db = load("select_db", 2);
-	public static var request = load("request", 2);
-	public static var close = load("close", 1);
-	public static var escape = load("escape", 2);
-	public static var set_conv_funs = load("set_conv_funs", 4);
-	public static var result_get_length = load("result_get_length", 1);
-	public static var result_get_nfields = load("result_get_nfields", 1);
-	public static var result_next = load("result_next", 1);
-	public static var result_get = load("result_get", 2);
-	public static var result_get_int = load("result_get_int", 2);
-	public static var result_get_float = load("result_get_float", 2);
-	public static var result_fields_names = neko.Lib.loadLazy(lib, "result_get_fields_names", 1);
+	public static var connect : Dynamic = load("connect", 1);
+	public static var select_db : Dynamic = load("select_db", 2);
+	public static var request : Dynamic = load("request", 2);
+	public static var close : Dynamic = load("close", 1);
+	public static var escape : Dynamic = load("escape", 2);
+	public static var set_conv_funs : Dynamic = load("set_conv_funs", 4);
+	public static var result_get_length : Dynamic = load("result_get_length", 1);
+	public static var result_get_nfields : Dynamic = load("result_get_nfields", 1);
+	public static var result_next : Dynamic = load("result_next", 1);
+	public static var result_get : Dynamic = load("result_get", 2);
+	public static var result_get_int : Dynamic = load("result_get_int", 2);
+	public static var result_get_float : Dynamic = load("result_get_float", 2);
+	public static var result_fields_names : Dynamic = neko.Lib.loadLazy(lib, "result_get_fields_names", 1);
 }
 
 private class MysqlResultSet implements sys.db.ResultSet {

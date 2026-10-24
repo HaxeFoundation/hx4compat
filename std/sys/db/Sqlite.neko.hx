@@ -61,7 +61,7 @@ private class SqliteConnection implements Connection {
 			s.add(quote(Std.string(v)));
 	}
 
-	public function lastInsertId() {
+	public function lastInsertId():Int {
 		return _last_id(c);
 	}
 
@@ -81,11 +81,11 @@ private class SqliteConnection implements Connection {
 		request("ROLLBACK");
 	}
 
-	static var _encode = neko.Lib.load("std", "base_encode", 2);
-	static var _connect = neko.Lib.load("sqlite", "connect", 1);
-	static var _close = neko.Lib.load("sqlite", "close", 1);
-	static var _request = neko.Lib.load("sqlite", "request", 2);
-	static var _last_id = neko.Lib.load("sqlite", "last_insert_id", 1);
+	static var _encode : Dynamic = neko.Lib.load("std", "base_encode", 2);
+	static var _connect : Dynamic = neko.Lib.load("sqlite", "connect", 1);
+	static var _close : Dynamic = neko.Lib.load("sqlite", "close", 1);
+	static var _request : Dynamic = neko.Lib.load("sqlite", "request", 2);
+	static var _last_id : Dynamic = neko.Lib.load("sqlite", "last_insert_id", 1);
 }
 
 private class SqliteResultSet implements ResultSet {
@@ -184,12 +184,12 @@ private class SqliteResultSet implements ResultSet {
 		return null;
 	}
 
-	static var result_next = neko.Lib.load("sqlite", "result_next", 1);
-	static var result_get_length = neko.Lib.load("sqlite", "result_get_length", 1);
-	static var result_get_nfields = neko.Lib.load("sqlite", "result_get_nfields", 1);
-	static var result_get = neko.Lib.load("sqlite", "result_get", 2);
-	static var result_get_int = neko.Lib.load("sqlite", "result_get_int", 2);
-	static var result_get_float = neko.Lib.load("sqlite", "result_get_float", 2);
+	static var result_next : Dynamic = neko.Lib.load("sqlite", "result_next", 1);
+	static var result_get_length : Dynamic = neko.Lib.load("sqlite", "result_get_length", 1);
+	static var result_get_nfields : Dynamic = neko.Lib.load("sqlite", "result_get_nfields", 1);
+	static var result_get : Dynamic = neko.Lib.load("sqlite", "result_get", 2);
+	static var result_get_int : Dynamic = neko.Lib.load("sqlite", "result_get_int", 2);
+	static var result_get_float : Dynamic = neko.Lib.load("sqlite", "result_get_float", 2);
 }
 
 class Sqlite {
